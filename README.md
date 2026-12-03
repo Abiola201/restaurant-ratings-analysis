@@ -38,7 +38,8 @@ The deliverable is a five-page interactive Power BI dashboard — **Overview, Ra
 
 ## Data Sources
 
-The dataset is a 2012 consumer survey of restaurants in Mexico, provided as five linked tables:
+The dataset is a 2012 consumer survey of restaurants in Mexico, provided as five linked analytical tables, alongside a data dictionary. The original Excel source files are stored in the `data/raw/` folder.
+
 
 | Table | Rows | Contents |
 |---|---|---|
@@ -140,10 +141,11 @@ These are hypotheses drawn from a young, student-heavy sample of 138 respondents
 
 ## Repository Contents
 
-- `Restaurant_Rating_Capstone_Report.docx` — full written report (this README condensed from it)
-- `Restaurant_Rating_Capstone.pbix` — Power BI dashboard file
-- `screenshots/` — dashboard page images (Overview, Ratings Drivers, Consumers, Demand and Supply, Investment)
+- `data/raw/` — Original Excel datasets and data dictionary.
+- `Restaurant_Rating_Capstone.pbix` — Interactive Power BI dashboard.
+- `Restaurant_Rating_Capstone_Report.docx` — Full written project report.
+- `screenshots/` — Dashboard page images (Overview, Ratings Drivers, Consumers, Demand and Supply, Investment).
+- `README.md` — Project overview, methodology, findings, and recommendations.
 
----
 
 *Prepared by Abiola Damilola Mercy for the Digitaley Drive Data Analyst Bootcamp capstone.*
